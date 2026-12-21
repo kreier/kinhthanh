@@ -1,6 +1,8 @@
 # Dọc Kinh Thánh
 
-[![pages-build-deployment](https://github.com/kreier/kinhthanh/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/kreier/kinhthanh/actions/workflows/pages/pages-build-deployment)
+![GitHub License](https://img.shields.io/github/license/kreier/kinhthanh)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/kinhthanh)
+[![Deploy Jekyll with GitHub Pages dependencies preinstalled](https://github.com/kreier/kinhthanh/actions/workflows/jekyll-gh-pages.yml/badge.svg)](https://github.com/kreier/kinhthanh/actions/workflows/jekyll-gh-pages.yml)
 
 Những điểm nổi bật trong bài đọc Kinh Thánh
 
